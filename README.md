@@ -1,5 +1,7 @@
-# Mantine Vite template
+# Politics Helpers
 
-Get started with the template by clicking `Use this template` button on the top of the page.
-
-[Documentation](https://mantine.dev/guides/vite/)
+- Platform for all things civic information
+  - Voting information
+  - Congress & Senate information
+  - Lobbying information
+  - more
